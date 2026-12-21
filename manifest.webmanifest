@@ -1,0 +1,10 @@
+{
+  "name": "Pi Parfums",
+  "short_name": "Pi Parfums",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f4ef",
+  "theme_color": "#171512",
+  "description": "The fragrance encyclopedia",
+  "icons": []
+}

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171512">
+  <meta name="description" content="Pi Parfums — khám phá và tra cứu thế giới nước hoa.">
+  <title>Pi Parfums — Fragrance Encyclopedia</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Pi Parfums home"><span class="brand-mark">π</span><span>PI <b>PARFUMS</b></span></a>
+    <nav><a href="#discover" data-i18n="discover">Khám phá</a><a href="#about" data-i18n="about">Giới thiệu</a></nav>
+    <button id="langBtn" class="lang-btn" aria-label="Switch language">EN</button>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow" data-i18n="eyebrow">THE FRAGRANCE ENCYCLOPEDIA</div>
+      <h1 data-i18n="headline">Khám phá thế giới<br><em>nước hoa.</em></h1>
+      <p data-i18n="intro">Tra cứu mùi hương, thương hiệu, nốt hương và câu chuyện phía sau mỗi chai nước hoa.</p>
+      <div class="search-wrap">
+        <span>⌕</span><input id="searchInput" type="search" placeholder="Tìm tên nước hoa hoặc thương hiệu..." autocomplete="off">
+        <button id="clearSearch" title="Clear">×</button>
+      </div>
+      <div class="quick-tags"><span data-i18n="popular">PHỔ BIẾN</span><button class="tag" data-query="Dior Sauvage">Dior Sauvage</button><button class="tag" data-query="Bleu de Chanel">Bleu de Chanel</button><button class="tag" data-query="Club de Nuit">Club de Nuit</button></div>
+    </section>
+
+    <section id="discover" class="catalog">
+      <div class="section-head"><div><div class="eyebrow" data-i18n="curated">CURATED DATABASE</div><h2 data-i18n="collection">Thư viện nước hoa</h2></div><span id="resultCount" class="count"></span></div>
+      <div class="filters">
+        <select id="genderFilter" aria-label="Gender"><option value="all" data-i18n="allGenders">Tất cả giới tính</option><option value="men" data-i18n="men">Nam</option><option value="women" data-i18n="women">Nữ</option><option value="unisex" data-i18n="unisex">Unisex</option></select>
+        <select id="concentrationFilter" aria-label="Concentration"><option value="all" data-i18n="allConcentrations">Mọi nồng độ</option><option>EDP</option><option>EDT</option><option>Parfum</option><option>Extrait</option></select>
+        <select id="sortFilter" aria-label="Sort"><option value="featured" data-i18n="featured">Nổi bật</option><option value="az" data-i18n="az">Tên A–Z</option></select>
+      </div>
+      <div id="productGrid" class="product-grid"></div>
+      <div id="emptyState" class="empty hidden" data-i18n="empty">Không tìm thấy kết quả. Hãy thử từ khóa khác.</div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="about-symbol">π</div><div><div class="eyebrow">ABOUT PI PARFUMS</div><h2 data-i18n="aboutTitle">Một thư viện dành cho người yêu mùi hương.</h2><p data-i18n="aboutText">Pi Parfums hướng đến việc hệ thống hóa kiến thức nước hoa: từ dữ liệu sản phẩm, cấu trúc mùi hương đến trải nghiệm cộng đồng.</p></div>
+    </section>
+  </main>
+  <footer><span>PI PARFUMS</span><span data-i18n="footer">Bản thử nghiệm đầu tiên · Dữ liệu mẫu</span></footer>
+
+  <dialog id="detailDialog">
+    <button class="dialog-close" id="closeDialog" aria-label="Close">×</button>
+    <div id="detailContent"></div>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
