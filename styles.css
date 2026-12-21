@@ -9,3 +9,29 @@
 .brand-mark{color:#a98b65}
 .tag:hover{border-color:#a98b65;color:#e4cba8}
 .filters select:focus,.search-wrap:focus-within{outline:1px solid #a98b65}
+
+/* Editorial fragrance dossier */
+#detailDialog{width:min(820px,94vw);max-height:90vh;background:var(--paper)}
+#detailContent{padding:30px 34px 36px}
+.detail-hero{display:grid;grid-template-columns:minmax(130px,220px) 1fr;gap:28px;align-items:center;padding:12px 0 28px}
+.detail-bottle{height:245px;background:linear-gradient(145deg,#e8e3d8,#ded8cb);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.detail-bottle:before{content:"";width:112px;height:166px;border-radius:35% 35% 17% 17%;background:linear-gradient(100deg,#c8c1b4,#f8f6ef 48%,#b9b09f);box-shadow:12px 18px 30px #665c4b35}
+.detail-cap{position:absolute;top:35px;width:40px;height:24px;background:#a99b82;border-radius:3px 3px 0 0;z-index:1}
+.detail-bottle-name{position:absolute;top:112px;z-index:2;width:100px;text-align:center;font:10px/1.5 'Playfair Display',serif;letter-spacing:1px;color:#554b3d}
+.detail-heading .detail-title{font-size:clamp(27px,5vw,42px);line-height:1.12}
+.data-status{display:inline-block;margin-top:18px;padding:7px 9px;border:1px solid #d9cbb6;color:#897453;font-size:8px;letter-spacing:1.3px;font-weight:700}
+.detail-section{padding-top:22px;margin-top:23px;border-top:1px solid var(--line)}
+.detail-section h3{font-size:23px;margin:7px 0 9px}
+.section-eyebrow{font-size:9px;letter-spacing:2px;color:var(--gold);font-weight:700}
+.detail-description,.detail-hint{font-size:13px;line-height:1.85;color:#655f55;margin:0;max-width:680px}
+.detail-hint{font-size:11px;color:var(--muted);margin-bottom:16px}
+.pyramid{display:grid;gap:9px}
+.pyramid-row{display:grid;grid-template-columns:145px 1fr;gap:14px;align-items:center;background:#eeebe3;padding:14px}
+.pyramid-label span{display:block;font:17px 'Playfair Display',serif}
+.pyramid-label small{display:block;color:var(--muted);font-size:9px;margin-top:4px}
+.note{background:#f8f6f1;border:1px solid #e7e1d6}
+.performance-note{padding:16px;background:#eeebe3}
+.performance-note b{font-size:12px;color:#786347}
+.performance-note p{font-size:11px;line-height:1.8;color:#716b61;margin:7px 0 0}
+.detail-disclaimer{font-size:10px;line-height:1.7;color:#999;margin:24px 0 0}
+@media(max-width:520px){#detailContent{padding:24px 19px 28px}.detail-hero{grid-template-columns:105px 1fr;gap:15px}.detail-bottle{height:175px}.detail-bottle:before{transform:scale(.72)}.detail-cap{top:24px;transform:scale(.8)}.detail-bottle-name{top:81px;width:82px;font-size:8px}.detail-heading .detail-title{font-size:25px}.data-status{font-size:7px;letter-spacing:.7px;margin-top:12px}.pyramid-row{grid-template-columns:1fr;gap:9px;padding:12px}.detail-grid{gap:9px}.detail-fact{padding:11px}.detail-fact b{font-size:11px}}
